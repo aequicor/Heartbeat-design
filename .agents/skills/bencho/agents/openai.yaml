@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bencho"
+  short_description: "Бесплатные примеры Bencho для Figma и Compose"
+  default_prompt: "Используй $bencho, чтобы подобрать бесплатный пример для поиска в Aurora и описать его адаптацию к Figma и Compose Multiplatform."
